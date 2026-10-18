@@ -10,7 +10,7 @@ sur votre Google Drive ou sur votre téléphone. Posé sur Drive et partagé, ce
 
 ### **[⬇ Télécharger Billy](https://github.com/v1nceB/APKlyst/raw/main/Billy/Billy.apk)**
 
-Version 1.3.7 — Android 7.0 ou plus récent. Ce lien donne toujours la dernière version.
+Version 1.3.12 — Android 7.0 ou plus récent. Ce lien donne toujours la dernière version.
 
 ## Installation
 

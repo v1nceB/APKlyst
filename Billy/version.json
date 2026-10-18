@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.3.7",
-  "date": "2026-10-16",
+  "versionCode": 20,
+  "versionName": "1.3.12",
+  "date": "2026-10-18",
   "url": "https://github.com/v1nceB/APKlyst/raw/main/Billy/Billy.apk",
-  "notes": "Nouveau : la base peut être chiffrée par une phrase secrète, depuis les paramètres. Billy ne plante plus sous Android 7. Un paiement saisi depuis le widget sans réseau est gardé et envoyé plus tard. Deux téléphones qui partagent une base n'effacent plus leurs saisies l'un l'autre. Corriger le montant d'un prélèvement pointé met le solde à jour. Le propriétaire d'une base est prévenu quand un nouveau téléphone l'ouvre."
+  "notes": "Nouveau : un budget par catégorie, au mois, à la semaine ou toutes les deux semaines, avec le report du reste d'une période sur la suivante. La barre de l'onglet carte se découpe selon les budgets, et la liste des paiements se déplie sous le solde. Le propriétaire d'une base peut réautoriser un téléphone refusé, et reprendre la propriété après un changement de téléphone. Si votre base est partagée, mettez à jour tous les téléphones avant de poser un budget."
 }
