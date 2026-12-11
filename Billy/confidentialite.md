@@ -1,9 +1,9 @@
 # Billy — Politique de confidentialité
 
-*Dernière mise à jour : 11 décembre 2026*
+*Dernière mise à jour : 12 décembre 2026*
 
 Billy est une application Android de suivi des prélèvements mensuels et des dépenses par carte,
-développée par V1B. Contact : v1bneuf@gmail.com.
+développée par V1Blabs. Contact : v1bneuf@gmail.com.
 
 ## En bref
 
